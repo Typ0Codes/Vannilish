@@ -1,0 +1,15 @@
+{
+  "name": "Vannilish",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/thunderstore-io",
+  "author": "SLDTyp0",
+  "description": "Vannila Style Cards",
+  "dependencies": [
+      "BepInEx-BepInExPack_ROUNDS-5.4.1900",
+      "willis81808-UnboundLib-3.1.4",
+      "Pykess-ModdingUtils-0.3.5",
+      "willis81808-ModsPlus-1.5.7",
+      "RoundsModding-AllThePatch-1.0.0",
+      "Root-GunProjectileSizePatch-1.1.2"
+  ]
+}
